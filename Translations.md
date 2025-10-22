@@ -7,12 +7,13 @@ Those are located over at `%APPDATA%\eh\eh's Clipboard\lang` or by clicking the 
 
 Translations are on .ini files, as filenames "`en-US.ini`" (`en` being english, `us` for united states)
 
-<img width="1026" height="711" alt="image" src="https://github.com/user-attachments/assets/d56b0b6e-1b4e-4cc1-9ea5-9831298be9bd" />
+![Language Folder](https://github.com/user-attachments/assets/d56b0b6e-1b4e-4cc1-9ea5-9831298be9bd)
 
 
 Normally, this is what it should like:
 
-<img width="1124" height="857" alt="image" src="https://github.com/user-attachments/assets/1d903e86-62ca-4d51-be06-1b4d668bc730" />
+![en-us](https://github.com/user-attachments/assets/1d903e86-62ca-4d51-be06-1b4d668bc730)
+
 
 When Translating, do note of the things:
 
