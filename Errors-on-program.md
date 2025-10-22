@@ -62,7 +62,7 @@ After changing your host file, reload it by opening a elevated command prompt an
 0.0.0.0 gist.github.com
 ```
 
-If the program is installed in a public or VDI environment where you cannot access GitHub, you will need to ask your organization to grant you access, otherwise, your organization will have to compile the program from the source by changing the line 81 on `about_qt.py` to their update url endpoint (making sure it is an .atom file) (on `with urlopen(f"https://github.com/huhuhuhuheh/ehclipboard/releases.atom")`), compiling instructions [here](https://github.com/huhuhuhuheh/ehclipboard/blob/main/README.md#compiling)
+If the program is installed in a public or VDI environment where you cannot access GitHub, you will need to ask your organization to grant you access, otherwise, your organization will have to compile the program from the source by changing the line [81](https://github.com/huhuhuhuheh/ehclipboard/blob/a37bb8906c1af8924e106e113afd2a9b30c35fd1/about_qt.py#L81C12-L81C99) on `about_qt.py` to their update url endpoint (making sure it is an .atom file) (on `with urlopen(f"https://github.com/huhuhuhuheh/ehclipboard/releases.atom")`), compiling instructions [here](https://github.com/huhuhuhuheh/ehclipboard/blob/main/README.md#compiling)
 
 ```py
     def run(self):
