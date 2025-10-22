@@ -96,3 +96,9 @@ If the program is installed in a public or VDI environment where you cannot acce
             result["error"] = str(e)
         self.finished.emit(result)
 ```
+
+#### Failed to fetch update: `<urlopen error [Errno 1101] getaddrinfo failed>`
+
+<img width="502" height="532" alt="image" src="https://github.com/user-attachments/assets/831498cc-810f-4cca-9b2a-54fdd71d66cd" />
+
+You are not connected to the internet, or anything like a VPN/Cloudfare WARP changed your connection
