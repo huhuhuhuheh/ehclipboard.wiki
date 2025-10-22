@@ -3,6 +3,8 @@
 
 The program only comes with one language: English (US) when you ran the program with the python script or from the exe (hardcoded to code), you are freely able to translate with whatever you want
 
+# Translating the program
+
 Those are located over at `%APPDATA%\eh\eh's Clipboard\lang` or by clicking the program icon --> "Edit Program's settings" --> "Open Languages Folder" if you select it to a custom path during installation
 
 Translations are on .ini files, as filenames "`en-US.ini`" (`en` being english, `us` for united states)
