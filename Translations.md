@@ -1,11 +1,11 @@
 > [!WARNING]
 > The program does not auto-detect anything you change to the ini files until you restart the program/script, this is something if i fix it or not on future versions
 
-The program only comes with one language: English (US) when you ran the program with the python script or from the exe (hardcoded to code), you are freely able to translate with whatever you want
+The program comes with 4 languages, English (US), Español (España), 日本語 and Português (Brasil), however if you are running from either the Microsoft Store Version, The python script, or any version from the desktop app that is v0.1.6 or older then you only have One Language: English (US) after running the program, you are freely able to translate with whatever you want
 
 # Translating the program
 
-Those are located over at `%APPDATA%\eh\eh's Clipboard\lang` or by clicking the program icon --> "Edit Program's settings" --> "Open Languages Folder" if you select it to a custom path during installation
+Those are located over at `%APPDATA%\eh\eh's Clipboard\lang`, `%LOCALAPPDATA%\Packages\ehehehuh.EhsClipboard_sej4jkmpyv8hg\LocalCache\Roaming\eh\eh's Clipboard\lang` If with the Microsoft Store Version or by clicking the program icon --> "Edit Program's settings" --> "Open Languages Folder" if you select it to a custom path during installation
 
 Translations are on .ini files, as filenames "`en-US.ini`" (`en` being english, `us` for united states)
 
